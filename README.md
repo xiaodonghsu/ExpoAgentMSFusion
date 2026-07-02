@@ -15,7 +15,7 @@
 
 ## MSFusion Websocket 部分协议
 
-[MSFusion 前端跟踪的 WebSocket 消息](docs\msfusion-ws-trace.md)
+[MSFusion 前端跟踪的 WebSocket 消息](docs/msfusion-ws-trace.md)
 
 ## 功能
 

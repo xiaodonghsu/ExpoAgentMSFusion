@@ -1,9 +1,11 @@
 # TRACE
 
+[命令枚举](enum_command.md)
+
 第一排是上行
 第二排是下行
 
-## 登录
+CMD_LOGIN
 
 ```JSON
 {"id":1,"action":257,"params":{"user":"admin","pwd":"admin"}}
@@ -11,12 +13,14 @@
 {"id":1,"action":257,"result":{"status":0,"info":{"version":"22.11.12.57","build_date":"2026-01-12 17:06:02","code_id":"a313e5b1befd86e209ab0884f0aef684146823d8","rtime":323702518,"uptime":323725,"mask":"","mac":"","port":0,"user":"","have_encryption_lock":true,"pot_days":-1,"pot_mins":-1}}}
 ```
 
+CMD_RES_ENUM_BYTYPE
+
 ```JSON
 {"id":2,"action":4097,"params":[{"type":"msfusion","detail":true}]}
 {"id":2,"action":4097,"result":{"status":562954248388608,"resource":[{"type":"MSFusion","detail":true}]}} 
 ```
 
-## 获取详细信息
+CMD_RES_ENUM_BYTYPE
 
 ```JSON
 {"id":3,"action":4097,"params":[{"type":"desktop","detail":true},{"type":"signal","detail":false},{"type":"scene","detail":false},{"type":"plan","detail":false}]}
@@ -25,10 +29,14 @@
 
 ```
 
+CMD_GET_PLAN_STATUS
+
 ```JSON
 {"id":4,"action":12292,"params":[]}
 {"id":4,"action":12292,"result":{"status":562954248388608,"plans":[]}}
 ```
+
+CMD_GET_CONFIG
 
 ```JSON
 {"id":5,"action":6,"params":["hide_mode_tab","hide_plan_tab"]}
@@ -36,11 +44,17 @@
 {"id":5,"action":6,"result":{"status":562954248388608,"cfg":{"hide_mode_tab":"","hide_plan_tab":""}}}
 ```
 
+{"id":5,"action":6,"result":{"status":562954248388608,"cfg":{"PowerCfg":"{\"cube\":\"CR\",\"addr\":\"serial://0.0.0.0?serial=4&setting=9600,N,8,1\",\"with_cube\":false,\"with_msfusion\":false,\"secs\":5,\"cube_millsecs\":1000,\"plc_info\":[],\"enable_wol\":false,\"wol_info\":[]}","after-office-opened-delay":"5","media_library_path":"C:\\ProgramData\\MSFusion\\msfusion_upload\\","remote_library_path":"C:\\ProgramData\\MSFusion\\msfusion_upload\\media_library"}}}
+
+CMD_GET_CONFIG
+
 ```JSON
 {"id":6,"action":6,"params":["remote_library_path"]}
 
 {"id":6,"action":6,"result":{"status":562954248388608,"cfg":{"remote_library_path":"C:\\ProgramData\\MSFusion\\msfusion_upload\\media_library"}}}
 ```
+
+CMD_WINDOW_ENUM
 
 ```JSON
 {"id":7,"action":8193,"params":null}
